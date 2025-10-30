@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.ItemAdminFragment">
+
+    <Button
+        android:id="@+id/bWatchDbItems"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/show_db_items"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/bWatchDbClothes"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/show_db_clothes"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/bWatchDbItems"
+        app:layout_constraintStart_toStartOf="@id/bWatchDbItems"
+        app:layout_constraintTop_toBottomOf="@id/bWatchDbItems" />
+
+    <Button
+        android:id="@+id/bAddItem"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/add_item"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/bWatchDbClothes"
+        app:layout_constraintStart_toStartOf="@id/bWatchDbClothes"
+        app:layout_constraintTop_toBottomOf="@id/bWatchDbClothes" />
+
+    <Button
+        android:id="@+id/bAddCloth"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/add_cloth"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/bAddItem"
+        app:layout_constraintStart_toStartOf="@id/bAddItem"
+        app:layout_constraintTop_toBottomOf="@id/bAddItem" />
+
+    <Button
+        android:id="@+id/bDeleteItem"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/change_item"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/bAddCloth"
+        app:layout_constraintStart_toStartOf="@id/bAddCloth"
+        app:layout_constraintTop_toBottomOf="@id/bAddCloth" />
+
+    <Button
+        android:id="@+id/bDeleteCloth"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/delete_cloth"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/bDeleteItem"
+        app:layout_constraintStart_toStartOf="@id/bDeleteItem"
+        app:layout_constraintTop_toBottomOf="@id/bDeleteItem" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

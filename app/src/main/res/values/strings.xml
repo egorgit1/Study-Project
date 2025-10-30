@@ -1,0 +1,117 @@
+<resources>
+    <string name="app_name">Course2</string>
+    <string name="shop_name">Охота и рыбалка</string>
+    <string name="search">Поиск</string>
+    <string name="shop">Магазин</string>
+    <string name="shops">Магазины</string>
+    <string name="workers">Сотрудники</string>
+    <string name="products">Продукция</string>
+    <string name="menu">Меню</string>
+    <string name="items">Товары</string>
+    <string name="suits">Костюмы</string>
+    <string name="knifes">Ножи</string>
+    <string name="pneumatic_rifles">Пневматика</string>
+    <string name="shop_info"><u>О нас</u></string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="hello_registration">Введите логин/пароль</string>
+    <string name="button_registrate">Зарегистрировать</string>
+    <string name="button_login">Войти</string>
+    <string name="button_search">Поиск</string>
+    <string name="button_user"><u>Продолжить как покупатель</u></string>
+    <string name="surname">Фамилия</string>
+    <string name="name">Имя</string>
+    <string name="patronymic">Отчество</string>
+    <string name="role">Должность</string>
+    <string name="login">Логин</string>
+    <string name="result">Общий балл</string>
+    <string name="password">Пароль</string>
+    <string name="passport_id">Номер паспорта</string>
+    <string name="registrate">Регистрация</string>
+    <string name="key_for_user">user</string>
+    <string name="key_for_shop">shop</string>
+    <string name="key_for_item">item</string>
+    <string name="change_item">Изменить товар</string>
+    <string name="change_cloth">Изменить одежду</string>
+    <string name="key_for_cloth">cloth</string>
+    <string name="key_for_worker">worker</string>
+    <string name="key_for_admin">admin</string>
+    <string name="payments">Платежи</string>
+    <string name="warning_for_ed">Поле должно быть заполнено!</string>
+    <string name="warning_for_address">Адрес введен неверно!</string>
+    <string name="warning_for_passport">Паспортные данные введены неверно!</string>
+    <string name="warning_for_login">Данные введены неверно!</string>
+    <string name="warning_for_id">Идентификатор введен неверно!</string>
+    <string name="warning_for_search">Введите не менее 2 символов!</string>
+    <string name="menu_admin">Меню администратора</string>
+    <string name="menu_user">Меню сотрудника</string>
+    <string name="delete">Удалить</string>
+    <string name="title">Название</string>
+    <string name="id">Идентификационный номер</string>
+    <string name="amount">Количество</string>
+    <string name="shop_address">Адрес магазина</string>
+    <string name="shop_information"><br>Магазин "Охота и рыбалка" существует с 2005 года.</br>
+        <br>Мы занимается розничной и оптовой торговлей товарами для охоты и рыбалки.</br>
+        <br>Основной ассортимент: одежда, удочки, ножи.</br>
+        <br></br>
+        <br>Адреса магазинов:</br>
+        <br>Красная, 2</br>
+        <br>Зеленая, 7</br>
+        <br>Синяя, 12</br>
+        <br></br>
+        <br>Контакты:</br>
+        <br>+375-44-111-00-00</br>
+        <br>+375-25-222-11-00</br>
+
+    </string>
+    <string name="description">Описание</string>
+    <string name="price">Цена</string>
+    <string name="size">Размер</string>
+    <string name="key_for_result">result</string>
+    <string name="show_db_customers">Просмотреть список покупателей</string>
+    <string name="show_db_items">Просмотреть список товаров</string>
+    <string name="show_db_workers">Просмотреть список продавцов</string>
+    <string name="show_db_shops">Просмотреть список магазинов</string>
+    <string name="show_db_clothes">Просмотреть список видов одежды</string>
+    <string name="show_db_users">Просмотреть список продавцов</string>
+    <string name="change_db_users">Изменить данные продавцов</string>
+    <string name="add_worker">Добавить продавца</string>
+    <string name="add_item">Добавить товар</string>
+    <string name="add_shop">Добавить магазин</string>
+    <string name="add_cloth">Добавить вид одежды</string>
+    <string name="delete_item">Удалить товар</string>
+    <string name="street_number">Номер дома</string>
+    <string name="street">Название улицы</string>
+    <string name="information">Информация</string>
+    <string name="delete_shop">Изменить магазин</string>
+    <string name="delete_cloth">Изменить вид одежды</string>
+    <string name="delete_worker">Удалить данные продавца</string>
+    <string name="change_worker">Изменить данные продавца</string>
+    <string name="change">Изменить</string>
+    <string name="next_image">След. фото</string>
+    <string name="sell_item">Продать товар</string>
+    <string name="sell_cloth">Продать вид одежды</string>
+    <string name="add_customer">Добавить покупателя</string>
+    <string name="change_db_customers">Изменить данные покупателей</string>
+    <string-array name="conditions">
+        <item>Фамилия</item>
+        <item>Имя</item>
+        <item>Отчество</item>
+        <item>Паспорт</item>
+    </string-array>
+    <string-array name="shops">
+        <item>Красная, 2</item>
+        <item>Зеленая, 7</item>
+        <item>Синяя, 12</item>
+    </string-array>
+    <string-array name="conditions_product">
+        <item>Название</item>
+        <item>Идентификатор</item>
+        <item>Цена</item>
+    </string-array>
+    <string-array name="conditions_cloth">
+        <item>Название</item>
+        <item>Идентификатор</item>
+        <item>Цена</item>
+        <item>Размер</item>
+    </string-array>
+</resources>

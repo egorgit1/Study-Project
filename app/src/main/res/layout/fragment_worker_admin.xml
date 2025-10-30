@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".fragments.ItemAdminFragment">
+
+    <Button
+        android:id="@+id/bWatchDbWorkers"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/show_db_workers"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/bAddWorker"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/add_worker"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/bWatchDbWorkers"
+        app:layout_constraintStart_toStartOf="@id/bWatchDbWorkers"
+        app:layout_constraintTop_toBottomOf="@id/bWatchDbWorkers" />
+
+    <Button
+        android:id="@+id/bDeleteWorker"
+        android:layout_width="250dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="@color/green"
+        android:text="@string/change_worker"
+        android:textColor="@color/black"
+        app:layout_constraintEnd_toEndOf="@id/bAddWorker"
+        app:layout_constraintStart_toStartOf="@id/bAddWorker"
+        app:layout_constraintTop_toBottomOf="@id/bAddWorker" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
